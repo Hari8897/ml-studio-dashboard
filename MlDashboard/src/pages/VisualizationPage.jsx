@@ -97,7 +97,7 @@ const Overview= ({datasetName, columns, chart, setChart, columnName, setColumnNa
             <div className="visualization-overview-input" >
                 <label htmlFor="#">Select Columns</label>
                 <select onChange={(e) => setColumnName(e.target.value)} >
-                {(!columns || columns.length===0)?(<option value="">Select Column</option>) :(columns.map((col, i) => (
+                {(!columns || columns.length===0)?(<option value="">Select Column name</option>) :(columns.map((col, i) => (
                             <option key={i} value={col}>{col}</option>
                     )))}
                 </select>
